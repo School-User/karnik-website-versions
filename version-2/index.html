@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prof. Karnik's Private Tuitions · Version 2</title>
+<meta name="claude:search" content="Editorial-style design option for a private mathematics tutoring website in Mumbai. Crisp white page with large serif headlines, thin rules and a single red accent, covering curricula, approach, tutors, universities, Google reviews and contact details. Resembles a quality magazine or a premium consultancy site.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#141414;--soft:#5d5d5d;--line:#e4e1de;--red:#c8191a;--paper:#fff;--tint:#f6f4f2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0 0 .45em}
+h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:24px}
+em{font-style:italic;color:var(--red)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;border-top:1px solid var(--line)}
+.kicker{font-size:14px;font-weight:600;color:var(--red);margin:0 0 16px}
+
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;font-family:"DM Serif Display",serif;font-size:22px}
+.brand img{width:34px;height:34px}
+nav{display:flex;gap:6px}
+nav a{text-decoration:none;font-size:14px;font-weight:500;padding:12px 10px}
+nav a:hover{color:var(--red)}
+.call{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--ink);color:#fff;text-decoration:none;font-size:14px;font-weight:600;border-radius:2px}
+.call:hover{background:var(--red)}
+@media(max-width:820px){nav{display:none}}
+@media(max-width:420px){.brand span{display:none}}
+
+.hero{padding:64px 0 88px;border:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:end}
+.hero p.lead{font-size:19px;color:var(--soft);max-width:30em;margin:0 0 32px}
+.actions{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.actions a.text{font-weight:600;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:5px;padding:10px 0}
+.hero figure{margin:0}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero figcaption{font-size:13px;color:var(--soft);margin-top:10px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero figure img{aspect-ratio:4/3}}
+
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.figs div{padding:28px 20px 28px 0;border-right:1px solid var(--line)}
+.figs div:last-child{border:0}
+.figs b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(40px,5vw,60px);line-height:1;color:var(--red)}
+.figs span{font-size:14px;color:var(--soft)}
+@media(max-width:700px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(2){border:0}.figs div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:56px}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr);gap:24px}}
+.cur{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.cur div{padding:20px 16px 20px 0}
+.cur b{font-family:"DM Serif Display",serif;font-weight:400;font-size:34px;display:block;line-height:1.1}
+.cur span{font-size:14px;color:var(--soft)}
+@media(max-width:600px){.cur{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;margin-top:56px}
+.list article{border-top:1px solid var(--line);padding:22px 0}
+.list h3{font-size:22px;margin-bottom:6px}
+.list p{margin:0;color:var(--soft)}
+@media(max-width:700px){.list{grid-template-columns:minmax(0,1fr)}}
+
+.about{background:var(--tint)}
+.about p.big{font-family:"DM Serif Display",serif;font-size:clamp(24px,2.8vw,32px);line-height:1.3;margin:0 0 24px}
+.about p{color:var(--soft);font-size:17px}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:64px}
+.team figure{margin:0}
+.team img{width:100%;aspect-ratio:1/1;object-fit:cover;filter:grayscale(.15)}
+.team h3{margin:18px 0 4px}
+.team p{margin:0;font-size:15px}
+@media(max-width:600px){.team{grid-template-columns:minmax(0,1fr)}}
+
+.unis{columns:2;column-gap:48px;margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+.unis li{font-family:"DM Serif Display",serif;font-size:24px;padding:14px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+@media(max-width:600px){.unis{columns:1}}
+.strip{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-top:64px}
+.strip img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:700px){.strip{grid-template-columns:minmax(0,1fr)}}
+
+.pull{font-family:"DM Serif Display",serif;font-size:clamp(28px,3.6vw,44px);line-height:1.2;margin:0 0 12px;max-width:24em}
+.pull::before{content:"“";color:var(--red)}
+.pull::after{content:"”";color:var(--red)}
+.by{font-size:15px;color:var(--soft);margin:0 0 56px}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 40px}
+.quotes figure{margin:0;border-top:1px solid var(--ink);padding-top:18px}
+.quotes blockquote{margin:0 0 12px;font-size:15px}
+.quotes figcaption{font-size:14px;font-weight:600}
+.quotes figcaption::before{content:"★★★★★  ";color:var(--red);letter-spacing:1px}
+.note{font-size:13px;color:var(--soft);margin-top:40px}
+@media(max-width:860px){.quotes{grid-template-columns:minmax(0,1fr)}}
+
+.contact{background:var(--ink);color:#f2f0ee;border:0}
+.contact h2{color:#fff}
+.contact .kicker{color:#ff6b6b}
+.rows{border-top:1px solid #444}
+.rows div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid #333}
+.rows dt{color:#a9a5a1;font-size:14px}
+.rows dd{margin:0;font-size:17px}
+.rows a{text-decoration-color:#ff6b6b;text-underline-offset:4px}
+address{font-style:normal}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1px solid #f2f0ee;text-decoration:none;font-weight:600;font-size:15px}
+.btns a:first-child{background:#fff;color:var(--ink)}
+.btns a:hover{background:var(--red);border-color:var(--red);color:#fff}
+@media(max-width:480px){.rows div{grid-template-columns:minmax(0,1fr);gap:2px}}
+footer{background:var(--ink);color:#8c8884;font-size:13px;padding:0 0 32px}
+footer .wrap{border-top:1px solid #333;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="images/logo.png" alt="" width="34" height="34"><span>Prof. Karnik's Private Tuitions</span></a>
+    <nav aria-label="Main"><a href="#teach">What we teach</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+    <a class="call" href="tel:+919867629416">Call us</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Mathematics tuition in Malad West, Mumbai</p>
+      <h1>Never settle for less than <em>the best</em>.</h1>
+      <p class="lead">Private maths tuition for IB, A level, MYP and IGCSE with Prof Karnik Shah and Prof Urvi Shah. Over 21 years of teaching, with students in more than 30 countries.</p>
+      <div class="actions">
+        <a class="call" href="#contact">Book a lesson</a>
+        <a class="text" href="#reviews">Read what students say</a>
+      </div>
+    </div>
+    <figure>
+      <img src="images/karnik-with-students.jpg" alt="Prof Karnik with two of his students" width="756" height="624">
+      <figcaption>Prof Karnik with his students.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap" style="margin-top:72px">
+    <div class="figs">
+      <div><b>21+</b><span>years of teaching</span></div>
+      <div><b>30+</b><span>countries</span></div>
+      <div><b>4</b><span>curricula</span></div>
+      <div><b>7s, A*s</b><span>achieved by students</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="teach">
+  <div class="wrap">
+    <div class="split">
+      <div><p class="kicker">What we teach</p><h2>Specialists in international curricula.</h2></div>
+      <div>
+        <p style="font-size:18px;color:var(--soft);margin-top:0">Focused mathematics instruction from the first lesson through to exams and the IA.</p>
+        <div class="cur" id="cur"></div>
+      </div>
+    </div>
+    <div class="list" id="approach"></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="split">
+      <div><p class="kicker">About us</p><h2>World-class teaching, close to home.</h2></div>
+      <div>
+        <p class="big">With over 21 years of expertise, we have helped students across the globe achieve outstanding results, including multiple 7s at leading international schools.</p>
+        <p>Our students come from schools in Mumbai, Dubai, Geneva, Hong Kong, Singapore, Latvia, Myanmar, the UK, the US and beyond. Professor Karnik brings a wealth of experience from teaching statistics and mathematics at the London School of Economics (LSE), so you receive instruction tailored to your success.</p>
+      </div>
+    </div>
+    <div class="team">
+      <figure><img src="images/prof-karnik.jpg" alt="Prof Karnik Shah" width="600" height="800"><h3>Prof Karnik Shah</h3><p>BE in Computer Science, Mumbai University. 21 years of experience.</p></figure>
+      <figure><img src="images/prof-urvi.jpg" alt="Prof Urvi Shah" width="523" height="468"><h3>Prof Urvi Shah</h3><p>Management Studies, Welingkar, Mumbai. 15 years of experience.</p></figure>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <div class="split">
+      <div><p class="kicker">Results</p><h2>Where our students go next.</h2><p style="color:var(--soft)">Our guidance has helped students meet their targets and gain admission to their dream universities, such as these.</p></div>
+      <ul class="unis" id="unis"></ul>
+    </div>
+    <div class="strip">
+      <img src="images/students-group.jpg" alt="A large group of students with Prof Karnik" width="1024" height="764" loading="lazy">
+      <img src="images/students-table.jpg" alt="Students gathered around a table" width="1200" height="540" loading="lazy">
+      <img src="images/students-lunch.jpg" alt="Prof Karnik and students at a group lunch" width="1024" height="768" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="kicker">What people say about us</p>
+    <p class="pull">Professor Karnik's instruction is one of the finest across Mumbai. As a teacher, he is extremely methodical, organised, and kind.</p>
+    <p class="by">Vasudev Pandey, on Google</p>
+    <div class="quotes" id="quotes"></div>
+    <p class="note">Five-star reviews from students and parents on Google, quoted as written.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Contact</p>
+      <h2>Start with a conversation.</h2>
+      <div class="btns">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=9%20Business%20Bay%2C%20Chincholi%20Bunder%20Road%2C%20Malad%20West%2C%20Mumbai%20400064">Get directions</a>
+        <a href="https://share.google/K8g1oMJwB87abykL8">See us on Google</a>
+      </div>
+    </div>
+    <dl class="rows">
+      <div><dt>Visit</dt><dd><address>1206, 9 Business Bay, Chincholi Bunder Road, Ram Nagar, behind Evershine Mall, Malad West, Mumbai 400064</address></dd></div>
+      <div><dt>Prof Karnik</dt><dd><a href="tel:+919867629416">+91 98676 29416</a></dd></div>
+      <div><dt>Prof Urvi</dt><dd><a href="tel:+919022600611">+91 90226 00611</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:shah.karnik25@gmail.com">shah.karnik25@gmail.com</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>&copy; <span id="yr">2026</span> Prof. Karnik's Private Tuitions</span><span>Malad West, Mumbai</span></div></footer>
+
+<script src="content.js"></script>
+<script>
+{
+  const S = window.SITE;
+  fill("cur", S.curricula, ([n, d]) => `<div><b>${esc(n)}</b><span>${esc(d)}</span></div>`);
+  fill("approach", S.approach, ([t, d]) => `<article><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`);
+  fill("unis", S.unis, u => `<li>${esc(u)}</li>`);
+  fill("quotes", S.quotes.filter(q => q[0] !== "Vasudev Pandey").slice(0, 6), ([n, q]) => `<figure><blockquote>${esc(q)}</blockquote><figcaption>${esc(n)}</figcaption></figure>`);
+  document.getElementById("yr").textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
