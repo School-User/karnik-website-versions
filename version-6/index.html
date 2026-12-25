@@ -9,7 +9,7 @@
 <meta property="og:description" content="IB, A level, MYP and IGCSE maths tuition in Malad West, Mumbai. Over 21 years of teaching.">
 <meta property="og:image" content="images/students-group.jpg">
 <meta name="theme-color" content="#ffffff">
-<meta name="claude:search" content="Refined editorial design for a private mathematics tutoring website in Mumbai. White page, serif headlines, one brand red, large black-and-white photos of students in class and together, teachers introduced early, Google reviews, universities and clear call and email buttons with a sticky mobile contact bar.">
+<meta name="claude:search" content="Refined editorial design for a private mathematics tutoring website in Mumbai. White page, serif headlines, one brand red, large, light black-and-white student photos, teachers introduced early, Google reviews, universities and clear call and email buttons with a sticky mobile contact bar.">
 <link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -115,7 +115,7 @@ nav a:hover{color:var(--ink)}
 @media(max-width:1000px){.people{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.person{grid-template-columns:minmax(0,1fr)}.person img{width:100%;aspect-ratio:1/1}}
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;margin-top:80px;align-items:center}
-.story img{width:100%;max-width:480px;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:var(--r)}
+.story img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r)}
 .story .big{font:400 clamp(24px,2.5vw,30px)/1.35 var(--serif);margin-bottom:20px}
 .story p{color:var(--soft)}
 @media(max-width:860px){.story{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:56px}}
@@ -126,9 +126,6 @@ nav a:hover{color:var(--ink)}
 .curricula b{display:block;font:400 38px/1 var(--serif);margin-bottom:12px}
 .curricula span{font-size:15px;color:var(--soft)}
 @media(max-width:860px){.curricula{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.inclass{margin:48px 0 0}
-.inclass img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r)}
-.inclass figcaption{font-size:13px;color:var(--mute);margin-top:12px}
 .approach{list-style:none;margin:72px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px}
 .approach li{padding:26px 0;border-top:1px solid var(--line)}
 .approach h3{font-size:22px;margin:0 0 6px}
@@ -136,13 +133,11 @@ nav a:hover{color:var(--ink)}
 @media(max-width:760px){.approach{grid-template-columns:minmax(0,1fr);margin-top:48px}}
 
 /* gallery */
-.gallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:auto auto;gap:16px}
-.gallery img:nth-child(2){grid-column:span 2}
-.gallery img:nth-child(3){object-position:50% 25%}
+.gallery{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:16px}
 .gallery img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}
 .gallery img:first-child{grid-row:span 2;aspect-ratio:auto;min-height:100%}
 .gallery img:not(:first-child){aspect-ratio:16/9}
-@media(max-width:700px){.gallery{grid-template-columns:minmax(0,1fr)}.gallery img:first-child{grid-row:auto;aspect-ratio:4/3}.gallery img:nth-child(2){grid-column:auto}}
+@media(max-width:700px){.gallery{grid-template-columns:minmax(0,1fr)}.gallery img:first-child{grid-row:auto;aspect-ratio:4/3}}
 .gallery-wrap{padding-top:0}
 
 /* reviews */
@@ -269,7 +264,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       </article>
     </div>
     <div class="story">
-      <img src="images/karnik-with-student.jpg" alt="Prof Karnik with one of his students" width="900" height="1200" loading="lazy">
+      <img src="images/karnik-with-students.jpg" alt="Prof Karnik with two of his students" width="756" height="624" loading="lazy">
       <div>
         <p class="big">With over 21 years of expertise, we have helped students across the globe achieve outstanding results, including multiple 7s at leading international schools.</p>
         <p>Our students come from schools in Mumbai, Dubai, Geneva, Hong Kong, Singapore, Latvia, Myanmar, the UK, the US and beyond. Professor Karnik brings a wealth of experience from teaching statistics and mathematics at the London School of Economics (LSE), so you receive instruction tailored to your success.</p>
@@ -285,7 +280,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <p class="lede">Focused mathematics instruction from the first lesson through to exams and the IA.</p>
     </div>
     <div class="curricula" id="cur"></div>
-    <figure class="inclass"><img src="images/students-studying.jpg" alt="Students working through maths problems with worksheets and calculators" width="1280" height="720" loading="lazy"><figcaption>Students working through problems together.</figcaption></figure>
     <ul class="approach" id="approach"></ul>
   </div>
 </section>
@@ -295,7 +289,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="gallery">
       <img src="images/students-lunch.jpg" alt="Prof Karnik and students at a group lunch" width="1024" height="768" loading="lazy">
       <img src="images/students-cafe.jpg" alt="A group of students together after class" width="1200" height="674" loading="lazy">
-      <img src="images/karnik-with-students.jpg" alt="Prof Karnik with two of his students" width="756" height="624" loading="lazy">
       <img src="images/students-table.jpg" alt="Students gathered around a table" width="1200" height="540" loading="lazy">
     </div>
   </div>
